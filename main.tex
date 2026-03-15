@@ -1,0 +1,481 @@
+\documentclass[a4paper,10pt]{article}
+% \usepackage[a4paper, bottom = 0.9in,left = 0.8in,right = 0.8in,top = 0.6in]{geometry}
+\usepackage[a4paper, bottom = 0.26in,left = 14.11mm,right = 14.11mm,top = 0.55in]{geometry}
+% \usepackage[a4paper, bottom = 6.4mm,left = 14.11mm,right = 14.11mm,top = 62.74mm]{geometry} 
+
+% 2.48|2.01
+
+\usepackage{graphicx}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{mdwlist}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{wrapfig}
+\usepackage{microtype}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{textcomp}
+\usepackage{verbatim}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage[colorlinks=false]{hyperref}
+\usepackage[usenames, dvipsnames]{color}
+\newcommand{\xfilll}[2][1ex]{
+\dimen0=#2\advance\dimen0 by #1
+\leaders\hrule height \dimen0 depth -#1\hfill}
+\usepackage{csvsimple}
+
+\titleformat{\section}{\large\scshape\raggedright}{}{0em}{}
+\renewcommand\labelitemi{\raisebox{0.4ex}{\tiny$\bullet$}}
+\renewcommand{\labelitemii}{$\cdot$}
+\pagenumbering{gobble}
+
+\begin{document}
+\vspace*{3.4cm}
+% \vspace*{4.8cm}
+
+\fontfamily{cmr}
+\selectfont
+
+
+\noindent Pursuing a \textbf{dual minor} in \textbf{Artificial Intelligence and Data Science} from \textbf{CMInDS, IIT Bombay} and in\\ \textbf{Computer Science and Engineering} offered by the \textbf{Department of Computer Science and Engineering, IIT Bombay}  \vspace{-12pt}
+
+\section*{{\LARGE \color{blue}Scholastic Achievements\xfilll[0pt]{1pt}}}
+\vspace{-9pt}
+\begin{itemize}[itemsep = -0.9 mm, leftmargin=3.5mm]
+    \item Awarded \textbf{Best Project Award} among the \textbf{entire batch} in the \textit{Electronic Design Lab} capstone project course\hfill{{(\textit{\textnormal{'25}}})}
+    
+    \item Conferred the \textbf{Undergraduate Research Award (URA01)} for significant contributions in \textbf{AI/ML Research}\hfill{{(\textit{\textnormal{'24}}})}
+    \item Secured an \textbf{All India Rank} of \textbf{2835} in \textbf{Joint Entrance Examination (Advanced)} among \textbf{0.16 million} students\hfill{{(\textit{\textnormal{'22}}})}
+	% \item Secured a position in {\bf Top 1.8 percentile} out of \textbf{0.16 million\texttt{+}} candidates in {\bf JEE Advanced} examination\hfill{{(\textit{\textnormal{'22}}})}
+	\item Achieved \textbf{99.4} percentile in the \textbf{JEE mains} examination among \textbf{1.1 million\texttt{+}} candidates across the country\hfill{{(\textit{\textnormal{'22}}})}
+	      
+	\item \textbf{State Topper} in \textbf{Indian Olympiad Qualifiers in Physics (IOQP)} stage-1 competing against \textbf{21K\texttt{+} }candidates\hfill{{(\textit{\textnormal{'22}}})}
+	      
+	% \item Received \textbf{Scholarship} for excellence in State Talent Search Examination \textbf{(STSE)} by \textbf{SCERT} (Goa) \hfill{{(\textit{\textnormal{'22}}})}
+	      
+	\item Recipient of \textbf{National Talent Search Examination (NTSE) Scholarship} by \textbf{NCERT}, Government of India \hfill{{(\textit{\textnormal{'20}})}}      
+\end{itemize}
+
+\vspace{-20pt}
+\section*{\LARGE \color{blue}Professional and Research Experience\xfilll[0pt]{1pt}}
+\vspace{-9pt}
+\noindent\large \textbf{AI-SW Engineer Intern $|$ Qualcomm Inc.} {}\normalsize
+% \vspace{0.05cm}%
+\hfill{{(\textit{\textnormal{May '25 - Jul '25}}})}\\
+\textit{Received a return-internship offer based on impactful performance and contributions}
+\hfill{{\textit{Corporate Internship}}}
+\vspace{-2mm}
+\begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+    \item Developed Qualcomm's novel \textbf{parallel computing API} for its \textbf{Neural Signal Processors} by porting CUDA kernels
+    \item Implemented and optimized parallel 1D, 2D, and 3D \texttt{argmin} kernels in both \textbf{CUDA C\texttt{++}} for NVIDIA GPUs and using the \textbf{LLVM-based} novel API for Qualcomm's \textbf{HVX-enabled} NSPs, employing the \textbf{SPMD} programming paradigm
+    \item Profiled the kernel performance across platforms, analyzing execution time, \textbf{memory bandwidth} and \textbf{throughput} 
+    % \item Profiled the kernel performance across platforms, analyzing execution time, \textbf{memory bandwidth}, and \textbf{throughput} to deliver a comparative analysis and feedback on the API's developer experience and hardware efficiency to the team
+\end{itemize}
+
+\vspace{-0.5mm}
+\noindent\large \textbf{Mutual Prompt Learning for VLMs using Federated Learning} {}\normalsize
+\vspace{0.05cm}%
+\hfill{{(\textit{\textnormal{Aug '25 - Ongoing}}})}\\
+\textit{\textbf{Advisor:} Prof. Amit Sethi} $|$ \textit{Supervised Research Experience}
+\hfill{{\textit{Research Project}}}
+\vspace{-0.2cm}
+\begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+    \item Investigated \textbf{Domain Generalization} for CLIP-based VLMs by replicating the \textbf{FedTPG} (\textit{ICLR '24}) framework and used \textbf{mixed-precision training} to analyze performance bottlenecks across \textbf{14 benchmark datasets} in \textbf{non-IID} settings
+    \item Engineered a novel \textbf{Multi-modal Prompt Generator} by integrating \textbf{Density Peak Clustering (DPC)} and \textbf{attention-weighted token merging} to extract fine-grained visual semantics for \textbf{prompt conditioning} of VLMs
+    \item Demonstrated that structured visual \textbf{clustering} outperforms naive image-conditioning (CoCoOp) in federated settings, achieving a \textbf{1.04\% accuracy gain} on unseen classes (Zero-Shot) and a \textbf{2.5\% boost} on fine-grained classification tasks
+\end{itemize}
+
+\vspace{-0.5mm}
+\noindent\large \textbf{Non-Parametric Noise Modeling For Quantum Imaging of Semiconductors} {}\normalsize
+% \vspace{0.05cm}%
+\hfill{{(\textit{\textnormal{Aug '25 - Dec '25}}})}\\
+\textit{\textbf{Advisors:} Prof. Ajit Rajwade (CSE), Prof. Kasturi Saha (EE)} \hfill{{\textit{RnD Project}}}
+\vspace{-2mm}
+\begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+\item Addressed fidelity limitations in \textbf{Quantum Diamond Microscopy (QDM)} by designing a \textbf{data-driven}, non-parametric model to handle spatially correlated and \textbf{temporally evolving noise} from NV-center data while imaging fabrications
+\item Integrated the \textbf{adaptive noise model} into the L1-regularized (\textbf{LASSO}) reconstruction pipeline, enhancing the \textbf{3D spatio-temporal recovery} of sparse magnetic fields from \textbf{dictionary-based} measurements for detecting faults in chips
+\end{itemize}
+
+\vspace{-20pt}
+\section*{\LARGE \color{blue}Technical Projects\xfilll[0pt]{1pt}}
+\vspace{-9pt}
+
+% \noindent\large \textbf{Mutual Prompt Learning for VLMs using Federated Learning} {}\normalsize
+% \vspace{0.05cm}%
+% \hfill{{(\textit{\textnormal{Aug '25 - Ongoing}}})}\\
+% \textit{\textbf{Advisor:} Prof. Amit Sethi} $|$ \textit{Supervised Research Experience}
+% \hfill{{\textit{Research Project}}}
+% \vspace{-0.2cm}
+% \begin{itemize}[itemsep = -0.7mm, leftmargin=3.5mm]
+%     \item 
+% \end{itemize}
+% \vspace{0.2cm}
+
+\noindent\large \textbf{AI-Assisted Enterprise Wi-Fi Radio Resource Management System}
+{}\normalsize
+\hfill{{(\textit{\textnormal{Oct '25 - Dec '25}}})}\\
+\textit{Inter-IIT Tech Meet 14.0}\textit{ $|$ WiFi Optimization for Client-Aware RRM Challenge by \textbf{\textit{ARISTA}}}
+\hfill{{\textit{Industrial Project}}}
+\vspace{-2mm}
+\begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+\item Collaborated in a \textbf{team of 15} to design an \textbf{additional-radio sensing orchestrator} leveraging \textbf{adaptive dwell scheduling}, \textbf{non-Wi-Fi classification} (BLE/Zigbee/FHSS), and \textbf{online change detection} to optimize resource management
+\item Developed a \textbf{Graph Neural Network (GNN)} to model the latent \textbf{interference graph} from cross-RSSI, CCA-busy correlations, and QoE outcomes, predicting \textbf{per-action QoE deltas} for power, channel, and OBSS-PD optimization
+\item Implemented a \textbf{safe-change planner} featuring \textbf{A/B toggles}, rollbacks, \textbf{change budgets}, and hysteresis
+\end{itemize}
+
+\vspace{-0.5
+mm}
+\noindent\large \textbf{Efficient Compressive Sensing via Convolutional Sparse Support Estimation} {}\normalsize
+\hfill{{(\textit{\textnormal{Mar '25 - Apr '25}}})}\
+\textit{\textbf{Advisor:} Prof. Ajit Rajwade }$|$
+\texttt{CS754}: \textit{Advanced Image Processing}
+\hfill{{\textit{Course Project}}}
+\vspace{-2mm}
+\begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+\item Implemented the \textbf{CSEN} framework for sparse support estimation in \textbf{Compressive Sensing}, using a compact \textbf{CNN} to directly map measurements to support, achieving a \textbf{0.945 F1-score} on MNIST at a low 0.25 measurement rate
+\item Leveraged CSEN as a Prior to accelerate iterative \textbf{Sparse Recovery}, developing a \textbf{Weighted FISTA} algorithm that enhanced MNIST reconstruction quality by \textbf{\texttt{+}9.8 dB SNR} and achieved a \textbf{2x speedup} over the traditional baseline
+\item Adapted the framework for \textbf{representation-based classification}, achieving \textbf{97.6\% accuracy} on a COVID-19 detection, and extended its use as a learned prior to guide weighted \textbf{Total Variation} minimization for recovering natural images
+\end{itemize}
+% \noindent\large \textbf{3D Shape Recovery and Depth Map Estimation from Monocular and Stereo Vision} {}\normalsize
+% \hfill{{(\textit{\textnormal{Jan '25 - Mar '25}}})}\\
+% \textit{\textbf{Advisor:} Prof. Subhasis Chaudhuri}
+% $|$ \texttt{EE702}: \textit{Computer Vision}
+% \hfill{{\textit{Course Project}}}
+% \vspace{-2mm}
+% \begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+% \item Developed a \textbf{Shape-from-Shading (SfS)} pipeline using a \textbf{variational framework} to recover 3D depth from single images %employing \textbf{ADAM optimization} with various integrability and custom smoothness \textbf{regularizers}
+% \item Implemented the \textbf{Semi-Global Block Matching (SGBM)} algorithm to compute pixel-wise \textbf{dense disparity maps}, configuring block size, smoothness penalties, and speckle filtering for robust \textbf{3D reconstruction} on the \textit{Middlebury} dataset
+% \item Validated the performance by analyzing SfS robustness to \textbf{sensor noise}, varying material properties and lighting ambiguity, and benchmarking the stereo algorithm against ground truth using metrics like \textbf{Bad Pixel Ratio} and MAE
+% \end{itemize}
+
+
+\newpage
+\vspace{-1mm}
+% \noindent\large \textbf{Style Transformer} {}\normalsize 
+% \hfill{{(\textit{\textnormal{Aug '24 - Nov '24}}})}\\
+% \textit{\textbf{Advisor:} Prof. Pushpak Bhattacharya}$|$ \texttt{CS626}: \textit{Natural Language Processing}
+% \hfill{{\textit{Course Project}}}
+% \vspace{-2mm}
+% \begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+% 	\item Implemented \textbf{Transformer-based architecture} for unpaired text style transfer, eliminating the need for disentangled latent representations by utilizing \textbf{self-attention} mechanisms and then evaluated the model on \textbf{Yelp} and \textbf{IMDb}
+%     % \item Leveraged \textbf{discriminator-based} training with two variants: conditional discriminator and multi-class discriminator
+%     \item Used \textbf{cycle consistency} and \textbf{adversarial training} to generate style-transferred sentences while retaining the content
+% \end{itemize}
+
+\noindent\large \textbf{AI-Generated Image Classification and Explainable Artifact Detection} 
+{}\normalsize 
+\hfill{{(\textit{\textnormal{Oct '24 - Dec '24}}})}\\
+\textit{Inter-IIT Tech Meet 13.0}\textit{ $|$ Computer Vision and Explainable AI Challenge by \textbf{Adobe Research}}
+\hfill{{\textit{Industrial Project}}}
+\vspace{-1mm}
+\begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+    \item Collaborated in a \textbf{team of 10} and engineered a classification pipeline integrating \textbf{DenseNet121} and \textbf{MobileNetV3} to distinguish between AI-generated and real images, achieving a peak accuracy of \textbf{98.6\%} on the \textbf{CIFAKE dataset}
+    \item Fine-tuned \textbf{GANs}, \textbf{Qwen2-VL} and \textbf{LLaVA-2B} \textbf{VLMs} using \textbf{QLoRA} for efficient artifact localization, leveraging a \textbf{Tree of Thoughts} taxonomy for hierarchical explanation across \textbf{70\texttt{+} artifact types} and achieving an \textbf{F1-score of 0.79}
+    \item Strengthened model robustness against \textbf{adversarial attacks} by implementing \textbf{FGSM} and \textbf{PGD} training, maintaining \textbf{92\% accuracy} under attack and enabling efficient, \textbf{cross-model generalization} with \textbf{$<$ 2s CPU inference}
+\end{itemize}
+
+
+% \noindent\large \textbf{Signal Processing for Post Hoc Explainability of Time-Series Classification} {}\normalsize
+% \vspace{0.05cm}%
+% \hfill{{(\textit{\textnormal{Apr '25}}})}\\
+% \textit{\textbf{Advisor:} Prof. V.M Gadre}
+% $|$ \texttt{EE338}: \textit{Digital Signal Processing}
+% \hfill{{\textit{Presentation}}}
+% \vspace{-0.2cm}
+% \begin{itemize}[itemsep = -0.7mm, leftmargin=3.5mm]
+% \item Presented an \textbf{explainable AI pipeline} for time-series, using \textbf{DFT}, \textbf{DWT}, and \textbf{CWT} to engineer interpretable features for a Random Forest classifier, achieving state-of-the-art performance in time series classifiers with high efficiency
+% \item Explained the 97.7\% accurate model on \textit{ECG200} by implementing post-hoc methods, including \textbf{Shapley Values} and \textbf{Sobol’s indices} for feature importance visualization and \textbf{Counterfactual Explanations} to identify decision boundaries
+% \end{itemize}
+% \vspace{0.2cm}
+
+
+% \vspace{-0.5mm}
+\noindent\large \textbf{End-to-End Image Captioning for Remote Sensing Imagery} {}\normalsize
+\vspace{0.05cm}%
+\hfill{{(\textit{\textnormal{Jul '25 - Nov '25}}})}\\
+\textit{\textbf{Advisor:} Prof. Amit Sethi} $|$ \texttt{EE782}: \textit{Advanced Topics in Machine Learning}
+\hfill{{\textit{Course Project}}}
+\vspace{-0.2cm}
+\begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+\item Developed CNN-\textbf{LSTM} and CNN-\textbf{Transformer} models with \textbf{ResNet-18/MobileNetV2} for satellite image captioning
+% \item Implemented end-to-end \textbf{encoder-decoder} models, a baseline \textbf{CNN-LSTM} and a modern \textbf{CNN-Transformer} where the backbone was swapped between \textbf{ResNet-18} and \textbf{MobileNetV2}, to generate descriptive captions for satellite images %from the \textit{RSICD} dataset.
+\item Engineered a complete training pipeline featuring \textbf{Teacher Forcing}, Cross-Entropy loss with \textbf{padding-ignorance}, and \textbf{Adam} optimization, implementing critical mechanisms like \textbf{causal self-attention masking} for the Transformer
+% \item Conducted a comprehensive analysis beyond standard metrics like \textbf{BLEU-score} by performing \textbf{slice analysis} to identify performance gaps on specific scenes, and generating \textbf{explainability} insights using \textbf{Grad-CAM} and \textbf{token occlusion}
+\item Analyzed model performance via \textbf{slice analysis} and explainability tools (\textbf{Grad-CAM, token occlusion}) beyond \textbf{BLEU}
+\end{itemize}
+
+% \noindent\large\textbf{MagniCam: A Real-Time Magnetic Field Camera} {}\normalsize
+% % \vspace{0.05cm}%
+% \hfill{{(\textit{\textnormal{Jan '25 - Apr '25}}})}\\
+% \textit{\textbf{Advisor:} Prof. Siddharth Tallur} $|$ \texttt{EE344}: \textit{Electronic Design Lab}
+% \hfill{{\textit{Capstone Project}}}
+% \vspace{-2mm}
+% \begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+%     \item Collaborated in a 5-member team to engineer a portable magnetic field camera from scratch on a \textbf{Zynq SoC} (\texttt{PYNQ-Z2}), interfacing an\textbf{ 8x8 array }of 3-axis Hall sensors to achieve real-time (\textbf{30 FPS}) dynamic magnetic vector field visualization
+%     % \item Co-designed the hardware-software architecture, leveraging the \textbf{FPGA} for real-time sensor data acquisition over multiplexed \textbf{SPI} and the \textbf{ARM core} for managing the GUI and \textbf{mechanical zoom} feature over magnetic field regions
+%     \item Spearheaded the \textbf{image processing} stack, acquiring raw 3-axis magnetic field data from the \textbf{FPGA} and implementing real-time visualization algorithms, using \textbf{bicubic interpolation} for smooth field maps and vector field plotting
+% \end{itemize}
+
+% \vspace{-1mm}
+
+% \noindent\large \textbf{3D Shape Recovery and Depth Map Estimation from Monocular and Stereo Vision} {}\normalsize
+% \hfill{{(\textit{\textnormal{Jan '25 - Mar '25}}})}\\
+% \textit{\textbf{Advisor:} Prof. Subhasis Chaudhuri}
+% $|$ \texttt{EE702}: \textit{Computer Vision}
+% \hfill{{\textit{Course Project}}}
+% \vspace{-2mm}
+% \begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+% \item Developed a \textbf{Shape-from-Shading (SfS)} pipeline using a \textbf{variational framework} to recover 3D depth from single images %employing \textbf{ADAM optimization} with various integrability and custom smoothness \textbf{regularizers}
+% \item Implemented the \textbf{Semi-Global Block Matching (SGBM)} algorithm to compute pixel-wise \textbf{dense disparity maps}, configuring block size, smoothness penalties, and speckle filtering for robust \textbf{3D reconstruction} on the \textit{Middlebury} dataset
+% \item Validated the performance by analyzing SfS robustness to \textbf{sensor noise}, varying material properties and lighting ambiguity, and benchmarking the stereo algorithm against ground truth using metrics like \textbf{Bad Pixel Ratio} and MAE
+% \end{itemize}
+
+% \noindent\large \textbf{Efficient Compressive Sensing via Convolutional Sparse Support Estimation} {}\normalsize
+% \hfill{{(\textit{\textnormal{Mar '25 - Apr '25}}})}\
+% \textit{\textbf{Advisor:} Prof. Ajit Rajwade }$|$
+% \texttt{CS754}: \textit{Advanced Image Processing}
+% \hfill{{\textit{Course Project}}}
+% \vspace{-2mm}
+% \begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+% \item Implemented the \textbf{CSEN} framework for sparse support estimation in \textbf{Compressive Sensing}, using a compact \textbf{CNN} to directly map measurements to support, achieving a \textbf{0.945 F1-score} on MNIST at a low 0.25 measurement rate
+% \item Leveraged CSEN as a Prior to accelerate iterative \textbf{Sparse Recovery}, developing a \textbf{Weighted FISTA} algorithm that enhanced MNIST reconstruction quality by \textbf{\texttt{+}9.8 dB SNR} and achieved a \textbf{2x speedup} over the traditional baseline
+% \item Adapted the framework for \textbf{representation-based classification}, achieving \textbf{97.6\% accuracy} on a COVID-19 detection, and extended its use as a learned prior to guide weighted \textbf{Total Variation} minimization for recovering natural images
+% \end{itemize}
+
+% \vspace{-0.5mm}
+\noindent\large \textbf{Predictive Modeling of Dental Infections using Deep Learning} {}\normalsize 
+\hfill{{(\textit{\textnormal{Jun '24 - Sept '24}}})}\\
+\textit{Koita Centre for Digital Health }(KCDH)\textit{ $|$ Prof. Kshitij Jadhav, IIT Bombay}
+\hfill{{\textit{Research Project}}}
+\vspace{-2mm}
+\begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+	\item Curated a \textbf{novel, unique dataset} of \textbf{997 Intraoral Periapical Radiograph (IOPA) images} with semantic annotations
+        \item Innovated a \textbf{unique preprocessing pipeline} using \textbf{customized threshold values }and\textbf{ blending ratios} for each and every image, significantly improving the output quality of using \textbf{Enhancement mMG} transformation algorithm
+	% \item Preprocessed images by cropping to a tight-fit box around the infected tooth, applying a \textbf{customized Enhancement mMG} transformation, and blending with the cropped images using \textbf{mathematical functions} for optimal results
+	\item Implemented a Deep Learning model utilizing the \textbf{DenseNet121 architecture}, optimized with the \textbf{ADAM optimizer} and \textbf{Focal loss} function achieving an accuracy of \textbf{73\%} through \textbf{hyperparameter tuning and optimization}
+	% \item Utilized \textbf{dynamic learning rate scheduling} to reduce learning rate on plateaus for enhanced convergence and accuracy and resolved significant challenges, including \textbf{high variance} in image dimensions, clarity, orientation, and brightness, along with a \textbf{small dataset size} and \textbf{class imbalance}. Currently, this innovative model is being prepared for \textbf{publication}
+        % \item Utilized \textbf{dynamic learning rate scheduling} to improve convergence, addressing challenges like \textbf{high variance} in image dimensions, brightness, \textbf{small dataset size}, and \textbf{class imbalance}. This research work was submitted for \textbf{publication}
+\end{itemize}
+
+% \large \textbf{Exploring YOLO Architectures for Computer Vision} {}\normalsize 
+% \vspace{0.05cm}%
+% \hfill{{(\textit{\textnormal{Jun '24 - Present}}})}\\
+% \textit{Medical Deep Learning and Artificial Intelligence Lab }(MeDAL)\textit{ $|$ Prof. Amit Sethi, IIT Bombay}
+% \hfill{{\textit{Summer Project}}}
+% \vspace{-2pt}
+% \begin{itemize}[itemsep = -0.7mm, leftmargin=3.5mm]
+%         % \item Conducted an in-depth analysis of \textbf{YOLO model architectures} from \textbf{version 1 to version 9}, examining architectural changes and enhancements. Focused on evaluating their accuracy, 
+        
+% 	\item Currently deploying each of the YOLO models (\textbf{YOLOv1 to YOLOv9}), comparing their performance on \textbf{benchmark datasets} to thoroughly understand their strengths, limitations and efficiency across diverse \textbf{object detection} tasks
+ 
+% 	\item  Fine-tuned models for optimal performance, \textbf{adjusting hyperparameters} and leveraging \textbf{Transfer Learning} techniques
+ 
+% 	\item Evaluated models using standard metrics like \textbf{mAP (mean Average Precision)}, \textbf{IOU (Intersection over Union)} and \textbf{F1\texttt{-}score}, documenting improvements and innovations introduced in each version for a detailed analysis
+% \end{itemize}
+
+% \noindent\large \textbf{Deep Generative Models: An Odyssey to a New Generative Model} 
+% \vspace{0.05cm}%
+% {\textit {}}\normalsize 
+% \hfill{{(\textit{\textnormal{May '24 - July '24}}})}\\
+% \textit{Season of Code} (SoC)\textit{ $|$ Web and Coding Club, IIT Bombay}
+% \vspace{-2pt}
+% \begin{itemize}[itemsep = -0.7mm, leftmargin=3.5mm]
+% 	% \item  Implemented some cutting-edge generative models, including VAEs, \textbf{GANs}, \textbf{Flow-based}, and \textbf{Diffusion Models}, \\developing expertise in \textbf{Encoder-Decoder based Networks} and\textbf{ U-Net architectures} for advanced applications
+% 	\item Built and trained a \textbf{Deep Convolutional Generative Adversarial Network (DCGAN)}, optimized the model layers to achieve \textbf{5\% accuracy gain}, documented loss curves and generated images for comprehensive and comparative analysis
+
+% 	\item Implemented and compared various \textbf{VAE architectures}, including \textbf{Vanilla}, \textbf{Encoder-Decoder networks}, and its \textbf{hybrid models}, evaluating each to identify the best-performing structure among all the experimental pipelines
+        
+%         \item Implemented \textbf{Diffusion Models} and \textbf{latent diffusion techniques}, incorporating modifications for \textbf{text-to-image generation} and \textbf{classifier-free guidance} and used \textbf{UNet} with \textbf{TimeEmbedding} to enhance the model performance
+% \end{itemize}
+
+% \vspace{0.2cm}
+% \noindent\large \textbf{Machine Learning for Architectural Layout Classification} {}\normalsize 
+% % \vspace{0.05cm}%
+% \hfill{{(\textit{\textnormal{Mar '24 - Apr '24}}})}\\
+% \textit{Advisor: Prof. Vinay Kulkarni} $|$ \texttt{DS203}: \textit{Programming for Data Science}
+% \hfill{{\textit{Course Project}}}
+% \vspace{-2pt}
+% \begin{itemize}[itemsep = -0.6mm, leftmargin=3.5mm]
+
+%     \item Utilized \textbf{OpenCV} for feature extraction and implemented \textbf{Gaussian Mixture Models (GMM)} and \textbf{DBSCAN clustering algorithms} to group building layouts into six distinct families, facilitating standardized design templates
+% 	\item Conducted complexity analysis using \textbf{K-means clustering} to categorize layouts into Low, Medium, and High complexity. Developed a custom similarity prediction algorithm to retrieve relevant past layouts based on input parameters
+ 
+%     \item \textbf{Engineered key features} like area, perimeter, compactness factor with the help of \textbf{OpenCV}, used \textbf{Principal component analysis} for \textbf{feature refinement} and evaluated models with \textbf{Silhouette Score} and \textbf{Davies-Bouldin Index}
+% \end{itemize}
+%----------------------------------------------
+% \vspace{0.2cm}
+% \large \textbf{Pipelined RISC Processor} {$|$ \textit {Course Project}}\normalsize 
+% \vspace{0.05cm}%
+% \hfill{{(\textit{\large{Apr '23 - May '23}}})}\\
+% \textit{EE309: Microprocessors $|$ Guide: Prof. Virendra Singh} 
+% \vspace{-1.5pt}
+% \begin{itemize}[itemsep = -0.6mm, leftmargin=3.5mm]
+% 	\item Designed a \textbf{6 stage pipelined RISC}, a \textbf{16 bit} processor with the stages instruction fetch, decode, register read, execute, memory access and write back in \textbf{VHDL} to execute \textbf{26} different instructions and achieve a \textbf{CPI} close to \textbf{1}
+% 	\item  Incorporated \textbf{Hazard Mitigation} techniques like \textbf{forwarding logic} for the program counter, register file, memory access unit and write back stage and \textbf{stalling unit} to handle branch instructions and various types of data dependencies 
+% 	\item Constructed key digital components like \textbf{Instruction Decoder, Register File, ALU, RAM} and \textbf{Pipeline Registers}
+% 	\item Performed extensive debugging to detect and resolve the issues and tested the design by implementing it on \textbf{FPGA}
+	      
+% \end{itemize}
+% \noindent
+% \section*{\LARGE \color{blue}PROFESSIONAL EXPERIENCE\xfilll[0pt]{1pt}}
+% \vspace{-8pt}
+
+% \noindent\large \textbf{Industrial Research Enhancement Intern} {}\normalsize 
+% % \vspace{0.05cm}%
+% \hfill{{(\textit{\textnormal{May '24 - Jul '24}}})}\\
+% \textit{Industrial Research and Consultancy Centre (IRCC), IIT Bombay} 
+% % \hfill{{\textit{Self Project}}}
+% \vspace{-2pt}
+% \begin{itemize}[itemsep = -0.6mm, leftmargin=3.5mm]
+%         \item Collaborated with \textbf{10\texttt{+} professors} for information dissemination to the industries and stakeholders
+        
+%         \item Authored documentations of \textbf{40\texttt{+} patents}, for the creation of a \textbf{compendium of granted patents}
+        
+% 		\item Partnered and worked with \textbf{20\texttt{+} co\texttt{-}interns}, leveraging research-writing skills to compile and present comprehensive information effectively through IIT Bombay's brochures and magazines
+% \end{itemize}
+
+
+% \vspace{-1mm}
+% \noindent\large \textbf{Image Compression using 2D Discrete Wavelet Transform (DWT)} {}\normalsize 
+% \hfill{{(\textit{\textnormal{Oct '23-Nov '23}}})}\\
+% \textit{Wadhwani Electronics Laboratory, IIT Bombay} 
+% \hfill{{\textit{Self Project}}}
+% \vspace{-2mm}
+% \begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+%     \item Worked in collaboration with a 4-member team to implement Image Compression using 2D DWT with the\\ \textbf{Haar wavelet basis function}, employing a filter-bank technique to achieve \textbf{enhanced efficiency in image processing}
+ 
+% 	\item Integrated \textbf{MATLAB and Python} for \textbf{image preprocessing}, and employed \textbf{VHDL} for robust hardware implementation
+ 
+% 	% \item Achieved compression results validated through \textbf{FPGA board testing} and quality analysis, gaining knowledge of the intricacies involved in \textbf{advanced image compression techniques} and its corresponding hardware design
+% \end{itemize}
+
+% \vspace{-0.5mm}
+\noindent\large\textbf {Quantum Information Technologies and Quantum Computing}{\textit {}} \normalsize 
+\hfill{{(\textit{\textnormal{May '23 - Aug '23}}})}\\
+\textit{Summer of Science \texttt{+} Learners' Space $|$ \textit{MnP Club}, \textit{IIT Bombay}}
+\vspace{-1.6mm}
+\begin{itemize}[itemsep = -0.9mm, leftmargin=3.5mm]
+	\item Implemented Quantum algorithms (\textbf{Bernstein-Vazirani, Deutsch-Josza, Shor's search, Grover's search}) utilizing the \textbf{Aer-simulator} for quantum research, showcasing their promising potential for future quantum advancements
+    	 \item Engineered a \textbf{Quantum circuit} using quantum gates such as \textbf{Pauli-X, CNOT, Hadamard, and Toffoli} to compute the \textbf{Hamming weight} of a given binary number and effectively incrementing the computational basis state by 1
+\end{itemize}
+
+% \vspace{+0.08cm}
+% \noindent\large \textbf{Combinatorial Computing} {\textit {}}\normalsize 
+% % \vspace{0.05cm}%
+% \hfill{{(\textit{\textnormal{May '23 - Aug '23}}})}\\
+% \textit{Summer of Coding $|$ \textit{Web and Coding Club}, \textit{IIT Bombay} }
+% \vspace{-2pt}
+% \begin{itemize}[itemsep = -0.6mm, leftmargin=3.5mm]
+% 	\item Studied \textbf{enumeration} of elementary configurations, \textbf{Backtrack Programming} and enumeration by \textbf{exhaustive search}, utilizing this knowledge to solve a two-player game of navigating a \textbf{weighted directed graph} in \textbf{polynomial time}
+    
+%     \item Developed a \textbf{Sudoku solver} using the \textbf{Z3 library} in Python and effectively applying \textbf{SAT formulation techniques}
+% \end{itemize}
+
+%--------------------------------------------------------------------------------------------------------Scholastic Achievements-----------------
+
+
+%-------------------------------------------------------------------------------------
+%   TECHNICAL SKILLS SECTION
+%---------------------------------------------------------------------------------
+\vspace{-18pt}
+\section*{\LARGE \color{blue}Technical Skills\xfilll[0pt]{1pt}}
+\vspace{-20pt}
+\begin{table}[htb]
+     \setlength{\leftmargin}{0.4cm}    
+     \begin{tabular}{|c | m{13.2cm}|}
+     
+ \hline
+ \textbf{Languages}& C, C\texttt{++}, CUDA, Python, Bash, SQL, \LaTeX, HTML, VHDL, Embedded C, 8051 Assembly \\ 
+ \hline
+ \textbf{Libraries \& Frameworks} & PyTorch, TensorFlow, OpenCV, NumPy, Pandas, NLTK, LangChain, PySpark, Qiskit, STL \\ 
+ \hline
+ \textbf{Developer Tools} & Git, Docker, MATLAB, Quartus, Keil IDE, GNU Radio, Jupyter, SolidWorks, TCAD, MySQL\\ 
+ \hline
+\end{tabular}
+\end{table}
+\vspace{-20pt}
+
+
+
+%-------------------------------------------------------------------------------------
+%   KEY COURSES SECTION
+%-------------------------------------------------------------------------------------
+%-------------------------------------------------------------------------------------
+\section*{{\LARGE \color{blue}Key Courses Undertaken\xfilll[0pt]{1pt}}}
+\vspace{-20pt}
+\begin{table}[htb]
+     \setlength{\leftmargini}{0.4cm}    
+     \begin{tabular}{|m{3.2cm} | m{14.1cm}|}
+     
+ \hline
+ \textbf{AI / ML}& \vspace{1pt} Computer Vision, Advanced Image Processing, Advanced Topics in ML*, AI Data and Policy*  \vspace{1pt} \\ 
+ \hline
+ \textbf{Maths \& Computing} & \vspace{1pt}Applied Linear Algebra, Probability and Random Processes, Markov Chains and Queuing Systems, Information Retrieval and Indexing of Graphs*, Simulation Modeling and Analysis* \vspace{1pt} \\ \hline
+\end{tabular}
+\end{table}
+\vspace{-8pt}
+\hfill * : \textit{To be completed by November '25} 
+
+
+%-------------------------------------------------------------------------------------
+%   Extra Curricular SECTION
+%-------------------------------------------------------------------------------------
+\vspace{-22pt}
+\section*{\LARGE \color{blue}Positions of Responsibility\xfilll[0pt]{1pt}}
+\vspace{-9pt}
+\noindent\large \textbf{Teaching Assistant $|$ CS663: Digital Image Processing} {}\normalsize 
+\hfill{{(\textit{\textnormal{Aug '25 - Ongoing}}})}\\
+% \vspace{-8pt}
+% \hline
+% \vspace{3pt}
+\noindent\textit{Instructor: Prof. Suyash Awate $|$ Department of CSE, IIT Bombay} 
+\vspace{-1.2mm}
+\begin{itemize}[itemsep = -1mm, leftmargin=3.5mm]
+    \item Part of a \textbf{9} student team selected for examination and evaluation of a class of \textbf{175} students throughout the semester
+    \item Addressed students’ course-related queries and conducted \textbf{bi-weekly Vivas} for problem-solving and concept discussions
+\end{itemize}
+
+% \vspace{-1mm}
+\noindent\large \textbf{Department Academic Mentor (D-AMP Mentor)} {}\normalsize 
+\hfill{{(\textit{\textnormal{2024, 2025}}})}\\
+\textit{Department of Electrical Engineering and SMP, IIT Bombay} 
+\vspace{-1.2mm}
+\begin{itemize}[itemsep = -1.1mm, leftmargin=3.5mm]
+	% \vspace{-14pt}
+	\item Served for two consecutive tenures by being in a \textbf{54} mentor team selected out of \textbf{176 applicants} after rigorous interviews
+	\item  Leading the \textbf{Experiences Subgroup}, curating and maintaining reviews of internships, placements and research
+\end{itemize}
+
+\noindent\large \textbf{Class Representative} \textit{}\normalsize 
+\hfill{{(\textit{\textnormal{Dec '22 - Aug '23}}})}\\
+\textit{Elected by a class of 200\texttt{+} students after multiple successful groundworks} 
+\hfill{{\textit{Dual Degree Batch}}}
+\vspace{-1.4mm}
+\begin{itemize}[itemsep = -1.1mm, leftmargin=3.5mm]
+	\item Addressed the issues of \textbf{200\texttt{+}} batchmates, catering to their academic, social and extra-curricular needs
+	\item Organized \textbf{two campus-wide Crypt hunts} for the entire batch with thorough\textbf{ planning and execution}
+\end{itemize}    
+\vspace{-16pt}
+\section*{\LARGE \color{blue}Extra-Curricular Activities\xfilll[0pt]{1pt}} 
+\vspace{-7pt}
+\begin{itemize}[itemsep = -0.8 mm, leftmargin=3.5mm]
+	\vspace{-0.5pt}
+	% \item Completed the online course \textbf{Machine Learning Specialization} on Coursera offered by Stanford University \hfill{{(\textit{\textnormal{'24}}})}
+	\item Selected for the \textbf{Inter-IIT Chess Summer Camp} under the guidance of expert coaches across the country
+	      \hfill{{(\textit{\textnormal{'24}}})}
+	      
+	% \item \textbf{Orchestrated} the Choir group for Department Convocation of Electrical Engineering, IIT Bombay \hfill{{(\textit{\textnormal{'23}}})}
+	      
+	\item Qualified for intra\texttt{-}department quarter\texttt{-}finals in \textbf{Football Tournament} organized by \textbf{EESA} at IIT Bombay \hfill{{(\textit{\textnormal{'22}}})}
+	          
+	\item Trained in \textbf{Carnatic music} for \textbf{over 5\texttt{+} years} and performed at various live platforms and occasions \hfill{{(\textit{\textnormal{'19}}})}
+	          
+	\item Played in the \textbf{Under\texttt{-}7 Open National Chess tournament} and secured an \textbf{All-India Rank} of \textbf{49} \hfill{{(\textit{\textnormal{'12}}})}
+	      
+\end{itemize}
+
+
+\end{document}

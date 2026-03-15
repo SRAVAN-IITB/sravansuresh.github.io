@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<article class="project-detail">
+  <header class="project-header">
+    <h1>{{ page.title }}</h1>
+    <div class="project-meta">
+      {% if page.date_range %}<span class="date-range">{{ page.date_range }}</span>{% endif %}
+      {% if page.type %}<span class="project-type">{{ page.type }}</span>{% endif %}
+      {% if page.advisor %}<span class="advisor">Advisor: {{ page.advisor }}</span>{% endif %}
+    </div>
+    {% if page.tags.size > 0 %}
+    <div class="project-tags">
+      {% for tag in page.tags %}
+        <span class="post-tag">{{ tag }}</span>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </header>
+  <div class="project-content">
+    {{ content }}
+  </div>
+  <footer class="project-footer">
+    <a href="{{ '/projects' | relative_url }}">&larr; Back to Projects</a>
+  </footer>
+</article>

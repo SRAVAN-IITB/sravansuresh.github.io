@@ -1,0 +1,12 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-content">
+      <p>&copy; {{ 'now' | date: "%Y" }} {{ site.author.name }}. Built with <a href="https://jekyllrb.com" target="_blank">Jekyll</a> &amp; hosted on <a href="https://pages.github.com" target="_blank">GitHub Pages</a>.</p>
+      <div class="footer-links">
+        {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}" target="_blank" aria-label="GitHub">GitHub</a>{% endif %}
+        {% if site.author.linkedin %}<a href="https://linkedin.com/in/{{ site.author.linkedin }}" target="_blank" aria-label="LinkedIn">LinkedIn</a>{% endif %}
+        {% if site.author.scholar %}<a href="https://scholar.google.com/citations?user={{ site.author.scholar }}" target="_blank" aria-label="Google Scholar">Scholar</a>{% endif %}
+      </div>
+    </div>
+  </div>
+</footer>

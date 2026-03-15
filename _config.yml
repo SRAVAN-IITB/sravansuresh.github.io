@@ -1,0 +1,62 @@
+# Site Settings
+title: "Sravan's Research Portfolio"
+description: "AI/ML · Computer Vision · Medical Imaging · LLVM-based SW Engineering"
+url: "https://sravansuresh.github.io" # e.g., https://sravansuresh.github.io
+baseurl: "/sravansuresh" # e.g., /repo-name if hosted at github.io/repo-name
+author:
+  name: "Sravan"
+  email: "sravansuresh@iitb.ac.in" # Add your email
+  bio: "Dual Degree student at IIT Bombay pursuing minors in AI & Data Science and Computer Science"
+  github: "SRAVAN-IITB" # Add your GitHub username
+  linkedin: "sravan-k-suresh-82ba33253/" # Add your LinkedIn username
+  scholar: "" # Add your Google Scholar ID
+
+# Build Settings
+markdown: kramdown
+highlighter: rouge
+permalink: /blog/:year/:month/:day/:title/
+
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  syntax_highlighter: rouge
+
+# Collections
+collections:
+  projects:
+    output: true
+    permalink: /projects/:title/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - main.tex
+  - "*.pdf"
+  - node_modules
+  - vendor
